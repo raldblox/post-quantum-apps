@@ -1,3 +1,12 @@
 [submodule "pq-402"]
 	path = pq-402
 	url = https://github.com/raldblox/pq-402.git
+	branch = main
+[submodule "perennial"]
+	path = perennial
+	url = https://github.com/raldblox/perennial.git
+	branch = main
+[submodule "overwinter"]
+	path = overwinter
+	url = https://github.com/raldblox/overwinter.git
+	branch = main
